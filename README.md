@@ -170,37 +170,6 @@ An academic project exploring telecom failure-severity prediction.
 
 ---
 
-## 📚 Currently Learning
-
-- Java and Object-Oriented Programming
-- Data Structures and Algorithms
-- Deep Learning and Computer Vision
-- Generative AI, Large Language Models, and Retrieval-Augmented Generation
-- AI Model Deployment
-- Software Testing and Development Practices
-
----
-
-## 🎓 Education
-
-**Kongu Engineering College, Erode**  
-B.Tech in Artificial Intelligence and Machine Learning  
-2024 - Present  
-**CGPA:** 8.34  
-Tamil Nadu, India
-
----
-
-## 🏆 Achievements
-
-- 🥇 **First Place:** Newell's N-Sights Dataset Visualization  
-  Artificial Intelligence Association, Kongu Engineering College · September 2025
-
-- 🥈 **Second Place:** 24-hour Tamil Mandram Competition  
-  Kongu Engineering College · October 2026
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
