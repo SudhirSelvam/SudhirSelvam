@@ -1,167 +1,147 @@
-
-<h1 align="center">Hi 👋, I'm Sudhir S</h1>
-
-<h3 align="center">
-AI & ML Undergraduate | Aspiring AI/ML Engineer | Software Developer
-</h3>
+<h1 align="center">Hi, I'm Sudhir S.</h1>
 
 <p align="center">
-  <a href="mailto:sudhir.selvam10@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/SudhirSelvam">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <strong>AI & Machine Learning Undergraduate | Software Developer</strong>
 </p>
 
----
+<p align="center">
+  <a href="mailto:sudhir.selvam10@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/sudhir-s-b83787301/">LinkedIn</a> ·
+  <a href="https://github.com/SudhirSelvam">GitHub</a>
+</p>
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a B.Tech Artificial Intelligence and Machine Learning student at Kongu Engineering College, passionate about building practical AI solutions and software applications.
+I'm a B.Tech Artificial Intelligence and Machine Learning student at
+**Kongu Engineering College, Tamil Nadu, India**.
 
-- 🔭 Currently working on AI-powered applications and real-world projects.
-- 🌱 Currently learning Java, Data Structures & Algorithms, and AI application development.
-- 🧠 Interested in Machine Learning, Deep Learning, Computer Vision, and Generative AI.
-- 💻 Exploring software development and full-stack technologies.
-- 🤝 Open to collaboration, internships, and learning opportunities.
-- 🎯 My goal is to develop efficient and meaningful technology solutions.
+I enjoy building practical AI applications and software tools, from
+computer-vision inspection and agricultural boundary extraction to
+desktop programming tools and task management applications.
 
----
+- Interested in machine learning, deep learning, and computer vision.
+- Building experience in desktop, mobile, and full-stack development.
+- Learning Java, data structures and algorithms, and AI application development.
+- Exploring generative AI, large language models, and model deployment.
+- Open to internships, collaboration, and learning opportunities.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-### Programming Languages
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, Java, C, JavaScript |
+| AI & Machine Learning | PyTorch, TensorFlow, Scikit-learn, YOLO, OpenCV |
+| Data & Analytics | NumPy, Pandas, Matplotlib, Power BI |
+| Web & Mobile | React, React Native, Expo, HTML, CSS |
+| Backend & APIs | Node.js, Express, Flask, FastAPI |
+| Desktop & Prototyping | PySide6, Streamlit |
+| Databases | MongoDB, MySQL |
+| Development Tools | Git, GitHub, VS Code, Jupyter, Google Colab |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+## Featured Projects
 
-### Artificial Intelligence & Machine Learning
+### Fabric Defect Detection
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+A computer-vision prototype for detecting fabric defects on a moving conveyor.
 
-### Data Science & Analytics
+- Uses YOLO11s with the BDFD9 dataset across nine defect classes.
+- Includes a Streamlit interface for demonstrating model predictions.
+- My focus is the model and software demo; my teammate built the conveyor,
+  camera, lighting, and ESP32 alert setup.
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-### Application Development & Databases
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
-
----
-
-## 🚀 Featured Projects
-
-### 🧵 Fabric Defect Detection System
-
-- Developed a real-time fabric defect detection model using YOLO11.
-- Worked with the BDFD9 dataset covering nine defect categories.
-- Built a Streamlit-based interface for model demonstration.
-- Focused on automated textile quality inspection.
-
-**Technologies:** Python, YOLO11, OpenCV, Streamlit
+**Technologies:** Python, YOLO11s, OpenCV, Streamlit
 
 [View Repository](https://github.com/SudhirSelvam/Fabric-Defect-Detection)
 
-### 📡 Predictive Maintenance for Telecom Networks
+### AgriParcel AI
 
-- Worked on LSTM-based failure severity prediction.
-- Explored data preprocessing and hyperparameter tuning for telecom equipment data.
+Agricultural bund and parcel boundary extraction from drone imagery.
 
-**Technologies:** Python, LSTM, Pandas, Scikit-learn
+- Uses a ResNet34 U-Net segmentation model with a Streamlit inference app.
+- Processes large images as georeferenced tiles while preserving pixel alignment.
+- Exports boundary masks, parcel masks, instance masks, and GeoJSON.
 
-### 🌍 Air Pollution Forecasting
+**Technologies:** Python, PyTorch, Streamlit, Geospatial Data Processing
 
-- Explored machine learning and deep learning approaches for pollution forecasting.
-- Compared Random Forest, XGBoost, RNN, LSTM, and GRU models.
-- Achieved an R² score of approximately 0.786 with the LSTM model in project experiments.
+[View Repository](https://github.com/SudhirSelvam/agricultural-bund-and-parcel-extraction)
 
-**Technologies:** Python, LSTM, GRU, XGBoost, Pandas
+### CodePractice Studio
 
-### 🤖 Generative AI Chatbot
+A Windows desktop application for practicing Python, Java, and C.
 
-- Built a chatbot using pretrained Hugging Face language models.
-- Experimented with FLAN-T5 and Qwen models.
-- Worked on API-based chatbot development using FastAPI.
+- Provides a code editor and playground with custom input, compile checks,
+  and program execution.
+- Supports programming questions with sample and hidden test evaluation.
+- Shows execution errors and time-limit feedback, and saves progress locally.
+- Includes Python in the packaged app; Java and C require installed compilers.
 
-**Technologies:** Python, Hugging Face, Transformers, FastAPI
+**Technologies:** Python, PySide6, Java, C
 
----
+[View Repository](https://github.com/SudhirSelvam/Code-Compiler)
 
-## 📚 Currently Learning
+### Faculty Task Manager
 
-- Java and Object-Oriented Programming
-- Data Structures and Algorithms
-- Deep Learning and Generative AI
-- Large Language Models and Retrieval-Augmented Generation
-- AI Model Deployment
-- Software Development Best Practices
+A task management application for department heads and faculty.
 
----
+- Provides separate HOD and faculty workflows for assigning and tracking tasks.
+- Supports priorities, deadlines, delegation requests, attachments,
+  notifications, and progress dashboards.
+- Uses JWT authentication and role-based access.
 
-## 🎓 Education
+**Technologies:** React Native, Expo, Node.js, Express, MongoDB
 
-**Kongu Engineering College**  
-B.Tech – Artificial Intelligence and Machine Learning  
-2024 – Present  
-Tamil Nadu, India
+[View Repository](https://github.com/SudhirSelvam/Faculty-Task-Manager)
 
----
+### VANGUARD / AccessAudit
 
-## 🏆 Achievements
+A transit accessibility review workspace for identifying barriers
+and prioritizing improvements.
 
-- 🥈 Second Place – 24-hour Tamil Mandram Competition
-- 🥇 First Place – Neweles Competition
+- Combines stop-level accessibility scoring, grievance clustering,
+  evidence review, and audit reports.
+- Includes a Flask/YOLO image-analysis prototype and MongoDB storage.
+- Provides a separate Kafka pipeline for event processing.
+- Reliable accessibility-feature detection requires custom-trained weights;
+  the default detector uses generic weights.
 
----
+**Technologies:** JavaScript, Vite, Python, Flask, YOLO, MongoDB, Kafka
 
-## 📊 GitHub Statistics
+[View Project](https://github.com/Inbakumaran-1221/VANGUARD/tree/main/Final%20Phase)
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=SudhirSelvam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=SudhirSelvam&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages"/>
-</p>
+### Telecom Predictive Maintenance
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=SudhirSelvam&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+An academic machine-learning project exploring telecom failure-severity prediction.
 
----
+- Prepares equipment and incident data for sequence modelling.
+- Uses an LSTM model to explore predictions that could support
+  maintenance planning.
 
-## 📫 Connect With Me
+**Technologies:** Python, Pandas, LSTM
 
-- 📧 Email: [sudhir.selvam10@gmail.com](mailto:sudhir.selvam10@gmail.com)
-- 💻 GitHub: [SudhirSelvam](https://github.com/SudhirSelvam)
+## Currently Learning
 
----
+- Java, object-oriented programming, and data structures and algorithms
+- Deep learning and computer vision
+- Large language models and retrieval-augmented generation
+- AI model deployment
+- Software testing and development practices
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SudhirSelvam&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
+## Education
 
-<p align="center">
-  <i>Building practical solutions while continuously learning and improving.</i>
-</p>
+**Kongu Engineering College, Erode**  
+B.Tech in Artificial Intelligence and Machine Learning  
+2024 - Present  
+**CGPA:** 8.34
+
+## Achievements
+
+- **First Place:** Newell's N-Sights Dataset Visualization,
+  Artificial Intelligence Association, Kongu Engineering College — September 2025.
+- **Second Place:** 24-hour Tamil Mandram Competition,
+  Kongu Engineering College — October 2026.
+
+## Connect With Me
+
+- **Email:** [sudhir.selvam10@gmail.com](mailto:sudhir.selvam10@gmail.com)
+- **LinkedIn:** [Sudhir S.](https://www.linkedin.com/in/sudhir-s-b83787301/)
+- **GitHub:** [SudhirSelvam](https://github.com/SudhirSelvam)
